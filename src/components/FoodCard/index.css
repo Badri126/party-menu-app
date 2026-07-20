@@ -1,0 +1,79 @@
+.food-card {
+  width: 30%;
+  background: #202536;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.food-card:hover {
+  transform: translateY(-6px);
+}
+
+.food-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.food-content {
+  padding: 18px 20px 22px;
+}
+
+.food-name{
+    font-size:30px;
+}
+
+.food-link{
+    text-decoration: none;
+
+}
+
+.category-badge{
+    color:orange;
+}
+
+.food-description{
+    color:grey;
+}
+
+.servings{
+    color:grey;
+}
+
+.veg-badge{
+    background-color: green;
+    border-radius: 10px;
+    padding:7px;
+    margin:9px;
+    color:#ffffff;
+    margin-left:20px;
+}
+
+.non-veg-badge{
+    background-color: red;
+    border-radius: 10px;
+    padding:7px;
+    margin:9px;
+    color:#ffffff;
+    margin-left: 16px;
+}
+
+.remove-button {
+  width: calc(100% - 32px);
+  margin: 20px 16px 16px;
+  height: 44px;
+  background: transparent;
+  border: 1px solid #dc2626;
+  color: #f87171;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.remove-button:hover {
+  background: #dc2626;
+  color: #ffffff;
+}
+

@@ -1,0 +1,80 @@
+.saved-recipes-container {
+  min-height: 100vh;
+  background-color: #0f0f11;
+  padding: 40px 70px;
+}
+
+.saved-recipes-header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.saved-heading {
+  color: #ffffff;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.recipes-count {
+  color: #9ca3af;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.food-list {
+  list-style-type: none;
+  padding-left: 0;  
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.empty-view {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.empty-heading {
+  color: #ffffff;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.empty-description {
+  color: #9ca3af;
+  font-size: 18px;
+  text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+  .saved-recipes-container {
+    padding: 20px;
+  }
+
+  .saved-heading {
+    font-size: 28px;
+  }
+
+  .recipes-count {
+    font-size: 15px;
+  }
+
+  .food-list {
+    justify-content: center;
+  }
+
+  .empty-heading {
+    font-size: 26px;
+    text-align: center;
+  }
+
+  .empty-description {
+    font-size: 16px;
+    width: 90%;
+  }
+}

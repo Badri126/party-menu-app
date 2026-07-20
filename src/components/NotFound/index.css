@@ -1,0 +1,68 @@
+.not-found-container {
+  min-height: 100vh;
+  background-color: #111111;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+.error-code {
+  color: #ff6900;
+  font-size: 100px;
+  font-weight: 700;
+  
+}
+
+.not-found-heading {
+  color: #ffffff;
+  font-size: 48px;
+  font-weight: 700;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.not-found-description {
+  color: #9ca3af;
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 450px;
+  margin-bottom: 35px;
+}
+
+.back-button {
+  background-color: #ff6900;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: #ea580c;
+}
+
+@media screen and (max-width: 768px) {
+  .error-code {
+    font-size: 72px;
+  }
+
+  .not-found-heading {
+    font-size: 34px;
+  }
+
+  .not-found-description {
+    font-size: 16px;
+  }
+
+  .back-button {
+    width: 100%;
+    max-width: 220px;
+  }
+}
