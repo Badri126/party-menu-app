@@ -128,7 +128,6 @@ class LoginForm extends Component {
           <button type="submit" className="login-btn">
             {isLoading ? 'Signing in...' : 'Sign In'}
           </button>
-
           
         </form>
       </div>
